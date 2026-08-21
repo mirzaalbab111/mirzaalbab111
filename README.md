@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there, I'm Mirza 👋
 
-<!--
-**mirzaalbab111/mirzaalbab111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Web Development Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about programming, web development, and problem solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+
+- HTML
+- CSS
+- JavaScript
+- C++
+- Python
+- Data Structures & Algorithms
+- Git & GitHub
+
+## 🌱 Currently Learning
+
+- React.js
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Web Development
+
+## 🚀 Projects
+
+- **VisionTalks-Python-Week1** — Python project and practice
+- **Local Repo** — HTML practice project
+- **Apna College Demo** — Git & GitHub practice
+
+## 🎯 Goals
+
+- Build real-world projects
+- Improve problem-solving skills
+- Strengthen DSA fundamentals
+- Become a skilled software developer
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/mirza-albab-7928b138b/)
+
+---
+
+⭐ Thanks for visiting my profile!
